@@ -1,0 +1,78 @@
+/* File: src/App.css */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to top, #ffe6f0, #ffccf2);
+  overflow: hidden;
+}
+
+.game-container {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.hud {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #444;
+  display: flex;
+  gap: 20px;
+  z-index: 10;
+}
+
+.player {
+  position: absolute;
+  bottom: 0;
+  width: 50px;
+  height: 50px;
+  background-color: #ff4081;
+  border-radius: 50%;
+  transform: translateX(-50%);
+}
+
+.cake {
+  position: absolute;
+  font-size: 2rem;
+  transition: top 0.2s linear;
+}
+
+.start-screen,
+.end-screen {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(255, 255, 255, 0.95);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  z-index: 100;
+  text-align: center;
+}
+
+.start-screen h1,
+.end-screen h2 {
+  font-size: 2.5rem;
+  color: #d6336c;
+}
+
+button {
+  padding: 10px 20px;
+  margin-top: 20px;
+  font-size: 1.2rem;
+  background-color: #ff4081;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.2s ease-in-out;
+}
+
+button:hover {
+  background-color: #e91e63;
+}
